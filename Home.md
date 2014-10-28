@@ -43,6 +43,16 @@ login as admin	password is skunkworks
 Best procedure discovered so far was found here:
 http://vfirsttechchallenge.pbworks.com/w/page/33378481/Samantha%20Setup
 
+# Field Control System
+## Main Field Control System
+Goto  http://www.usfirst.org/roboticsprograms/ftc/team-resources
+Scroll down and right to find the Field Control System section.
+Click the links for …
+* Field Control System Ver 3.0.6
+* Field control System User’s Guide
+
+## Setup Wizard
+Field Control System Setup Wizard
 
 
 Troubleshooting
