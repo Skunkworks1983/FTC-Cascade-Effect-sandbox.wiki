@@ -1,4 +1,6 @@
-# Installing GitHub (required Admin Permissions, i.e. Coach to login)
+# Installing GitHub 
+(requires Admin Permissions, i.e. Coach to login)
+
 ## Install git for Windows
 1. Go to [git for windows](http://msysgit.github.io/) 
 1. Click the Download button
