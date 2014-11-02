@@ -10,7 +10,7 @@ Need admin rights (Coach)
 1. Select **Run**
 1. Click **Next**, **Yes**, an standard defaults as you work through the installers.
 
-## Starup
+## Startup
 1. 1. Agree to license ... and it wants to download something; hope that works at RAHS ... click **Next**.
 1. When prompted to Install a global ignore file, click **Yes**.
 1. When prompted to add an account do the following
